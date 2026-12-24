@@ -4,13 +4,14 @@
 // seat-2 discount: if seat==2 and bid>cost+1 then bid--.
 // Clamp to [cost+1, ceiling]. Fully deterministic, no random/clock.
 
-import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs';
-import { join } from 'node:path';
+import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'fs';
+import { join } from 'path';
 
 const inputDir = process.env.MAKEFUN_INPUT_DIR || '/input';
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR || '/output';
 
-const inFiles = readdirSync(inputDir).filter(f => f.endsWith('.in'));
+// Deterministic: sort file list so multi-file runs produce stable output
+const inFiles = readdirSync(inputDir).filter(f => f.endsWith('.in')).sort();
 
 for (const inFile of inFiles) {
   const base = inFile.slice(0, -3); // strip .in
