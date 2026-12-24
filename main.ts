@@ -48,13 +48,13 @@ for (const inFile of inFiles) {
     if (order >= 26) {
       pct = 10;
     } else if (capacity * 2 <= ordersLeft) {
-      pct = 70;
+      pct = 70;  // capacity very scarce vs orders left: bid high, preserve capacity
     } else if (capacity <= ordersLeft) {
       pct = 55;
     } else if (capacity <= ordersLeft * 2) {
       pct = 35;
     } else {
-      pct = 20;
+      pct = 20;  // capacity abundant: bid low to win
     }
 
     let bid = cost + 1 + Math.floor((room - 1) * pct / 100);

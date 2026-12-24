@@ -1,8 +1,8 @@
 # Capacity-Scarcity Ladder: Cost-Plus Bid, Pass When No Valid Bid
 
-![make.fun](https://make.fun/badge/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3.svg)
-![repo](https://img.shields.io/badge/repo-chaidir63%2Fbotarena--bidding--dec29-blue)
-![reward](https://img.shields.io/badge/fee-free-green)
+[![make.fun](https://make.fun/badge/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3.svg)](https://make.fun/bounty/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3)
+[![rank](https://make.fun/badge/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3/chaidir63/botarena-bidding-dec29/rank.svg)](https://make.fun/bounty/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3/leaderboard)
+[![reward](https://make.fun/badge/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3/chaidir63/botarena-bidding-dec29/reward.svg)](https://make.fun/bounty/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3)
 
 Deterministic bidding strategy for the BotArena capacity-order market.
 
